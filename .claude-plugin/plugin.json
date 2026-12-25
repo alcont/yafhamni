@@ -15,5 +15,11 @@
     "small-business",
     "startup-ideas",
     "social-media"
-  ]
+  ],
+  "homepage": "https://ibrahimalhussain.com/en/",
+  "repository": "https://github.com/alcont/yafhamni",
+  "supportUrl": "https://github.com/alcont/yafhamni/issues",
+  "documentationUrl": "https://github.com/alcont/yafhamni#readme",
+  "privacyPolicyUrl": "https://github.com/alcont/yafhamni/blob/main/PRIVACY.md",
+  "termsOfServiceUrl": "https://github.com/alcont/yafhamni/blob/main/LICENSE"
 }
