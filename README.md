@@ -1,6 +1,6 @@
 # Yafhamni AI | يفهمني AI
 
-<img src="./logo.png" alt="Yafhamni AI logo" width="120">
+<img src="./.claude-plugin/icon.png" alt="Yafhamni AI logo" width="120">
 
 **Four Arabic-first assistants in one plugin.** Write one ordinary sentence, in Arabic or English, and get something you can use right away: a plan, a message, a calculation, a cheap test or a video script.
 
@@ -11,7 +11,7 @@ Created and owned by **Dr. Ibrahim Alhussain** · [Website](https://ibrahimalhus
 | `day-organizer` | Plans a day or an overloaded week, writes work messages, prepares meetings, minutes, reports and summaries |
 | `store-assistant` | Product descriptions, customer replies, offer and discount math, and reorder decisions for small shops |
 | `idea-checker` | Finds what could break a business idea and designs a cheap test before money is spent |
-| `content-studio` | Social media ideas, scripts, shooting and editing plans, captions, calendars and reading results, with a simple design file |
+| `content-studio` | Social media ideas, scripts, shooting and editing plans, captions, calendars and reading results, and simple slide designs |
 
 ## Try it
 
@@ -27,7 +27,7 @@ After installing, open a new chat and write what you need. The right assistant s
 - The plugin contains written instructions only. It has no server, no account, no tracking and no scripts that run on your computer.
 - It does not collect or store your data. Your chat stays between you and Claude under Anthropic's terms.
 - The assistants cannot post, send, buy or schedule anything for you.
-- `content-studio` includes one web page, `design-studio.html`. Claude can fill in a copy for you, and you open it yourself in your browser to export images or a short silent text video. The page works offline, makes no network requests, and your text stays on your device.
+- If you ask `content-studio` for a design, Claude can write a simple page for you in the chat. You open it in your own browser to save your slides as images.
 
 ## Limits
 
@@ -52,9 +52,9 @@ Answers can be wrong, so review them before you use them. Estimates are labelled
 - **منظم اليوم والعمل:** يرتب يومك وأسبوعك، ويكتب رسائل العمل، ويجهز الاجتماعات والتقارير والتلخيص.
 - **مساعد صاحب المتجر:** وصف المنتجات، والرد على العملاء، وحساب العروض، ووش تطلب من المورد.
 - **مدقق الفكرة:** يوريك وش ممكن يوقف فكرتك، وكيف تجربها برخص قبل ما تصرف.
-- **صانع المحتوى:** أفكار وسكربتات وتصوير ومونتاج وكابشن وجدول نشر وقراءة أرقامك، ومعه ملف تصميم بسيط.
+- **صانع المحتوى:** أفكار وسكربتات وتصوير ومونتاج وكابشن وجدول نشر وقراءة أرقامك، وتصاميم شرائح بسيطة.
 
-**خصوصيتك:** الإضافة تعليمات مكتوبة فقط. ما تجمع بياناتك ولا تحفظها، وما تنشر ولا ترسل ولا تشتري عنك. صفحة التصميم تشتغل في متصفحك بدون إنترنت، ونصك يبقى في جهازك.
+**خصوصيتك:** الإضافة تعليمات مكتوبة فقط. ما تجمع بياناتك ولا تحفظها، وما تنشر ولا ترسل ولا تشتري عنك.
 
 **راجع النتيجة قبل ما تستخدمها.** المساعدون ما يعطون نصيحة نهائية قانونية أو طبية أو ضريبية أو استثمارية.
 

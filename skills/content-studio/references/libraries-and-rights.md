@@ -21,7 +21,7 @@ Google Fonts: IBM Plex Sans Arabic، Tajawal، Cairo، Almarai، Readex Pro. و�
 
 ## برامج
 - **مبتدئ بالجوال:** محرر المنصة نفسها، أو CapCut.
-- **تصميم سريع:** استوديو التصميم المرفق، أو Canva.
+- **تصميم سريع:** صفحة الشرائح اللي تكتبها له، أو Canva.
 - **كمبيوتر بدون اشتراك:** DaVinci Resolve له نسخة مجانية.
 - **محترف:** Premiere Pro وAfter Effects.
 
