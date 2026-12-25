@@ -1,6 +1,6 @@
 # Yafhamni AI | يفهمني AI
 
-![Yafhamni AI logo](./logo.png)
+<img src="./logo.png" alt="Yafhamni AI logo" width="120">
 
 **Four Arabic-first assistants in one plugin.** Write one ordinary sentence, in Arabic or English, and get something you can use right away: a plan, a message, a calculation, a cheap test or a video script.
 
