@@ -1,0 +1,19 @@
+{
+  "name": "yafhamni",
+  "displayName": "Yafhamni AI",
+  "version": "2.0.0",
+  "icon": "./logo.png",
+  "description": "Four Arabic-first assistants for everyday work, small shops, testing a business idea and social media content. يفهمني: أربعة مساعدين بالعربي لتنظيم اليوم والعمل، وصاحب المتجر، وتدقيق فكرة المشروع، وصناعة المحتوى.",
+  "author": {
+    "name": "Dr. Ibrahim Alhussain",
+    "url": "https://ibrahimalhussain.com/en/"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "arabic",
+    "productivity",
+    "small-business",
+    "startup-ideas",
+    "social-media"
+  ]
+}
