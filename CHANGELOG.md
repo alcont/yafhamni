@@ -1,6 +1,6 @@
 # Changelog | سجل التغييرات
 
-## 2.1.0
+## 2.1.1
 
 **New**
 - `skill-maker` (Amer): turns one task you repeat into a reusable helper, with a card and a single skill file. It can also improve a card you paste and tidy a one-page note called "My desk" (مكتبي).

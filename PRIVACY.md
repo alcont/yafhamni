@@ -10,7 +10,7 @@
 - If you open an issue or discussion on GitHub, what you post there is public. Remove personal details first.
 - If this ever changes, this page will be updated before the change is released.
 
-Questions: open an issue at https://github.com/alcont/yafhamni/issues
+Questions: open an issue on the Issues page of this GitHub repository.
 
 <div dir="rtl">
 
@@ -24,6 +24,6 @@ Questions: open an issue at https://github.com/alcont/yafhamni/issues
 - إذا كتبت في صفحة المشروع على GitHub، فكلامك هناك عام للجميع. احذف معلوماتك الشخصية أولاً.
 - إذا تغير شي من هذا، نحدّث هذه الصفحة قبل نزول التغيير.
 
-للأسئلة: افتح Issue في الرابط اللي فوق.
+للأسئلة: افتح Issue في صفحة المشروع على GitHub.
 
 </div>
