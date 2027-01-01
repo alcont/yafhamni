@@ -45,7 +45,7 @@ Answers can be wrong, so review them before you use them. The three-case trial i
 
 - **An assistant did not start:** type `/` and choose it, or name the job clearly, such as "write a product description".
 - **No design or helper file:** turn on code execution and file creation in Claude's settings under Capabilities, then ask again. Claude skills need this setting to work.
-- **Installing from a phone:** Anthropic documents adding plugins from claude.ai or the desktop app. Add it there first, then use it in your mobile chats.
+- **Installing from a phone:** Anthropic documents adding plugins from the Claude website or the desktop app. Add it there first, then use it in your mobile chats.
 - **A new chat does not know your helper:** paste its card first, or add its file to your app.
 - **Anything else:** open an issue in this repository. For security problems, see `SECURITY.md`.
 
@@ -72,7 +72,7 @@ Answers can be wrong, so review them before you use them. The three-case trial i
 
 **ما طلع لك ملف؟** شغّل «تنفيذ الكود وإنشاء الملفات» من إعدادات Claude، قسم القدرات (Capabilities). المهارات في Claude تحتاجه عشان تشتغل.
 
-**التركيب:** من موقع claude.ai أو تطبيق الكمبيوتر، وبعدها تستخدمه في محادثات جوالك.
+**التركيب:** من موقع Claude أو تطبيق الكمبيوتر، وبعدها تستخدمه في محادثات جوالك.
 
 **راجع النتيجة قبل ما تستخدمها.** المساعدون ما يعطون نصيحة نهائية قانونية أو طبية أو ضريبية أو استثمارية.
 
