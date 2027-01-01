@@ -1,9 +1,9 @@
 {
   "name": "yafhamni",
   "displayName": "Yafhamni AI",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "icon": "./.claude-plugin/icon.png",
-  "description": "Four Arabic-first assistants for everyday work, small shops, testing a business idea and social media content. يفهمني: أربعة مساعدين بالعربي لتنظيم اليوم والعمل، وصاحب المتجر، وتدقيق فكرة المشروع، وصناعة المحتوى.",
+  "description": "Arabic-first assistants for everyday work, small shops, testing a business idea and social media content, plus one that turns a task you repeat into your own reusable helper, and a short wrap-up for long chats. يفهمني: مساعدون بالعربي لتنظيم اليوم والعمل، وصاحب المتجر، وتدقيق فكرة المشروع، وصناعة المحتوى. ومعهم عامر يصنع لك مساعداً لشغلتك اللي تكررها، و«خلّصنا» يقفل المحادثة بملخص تحفظه بنفسك.",
   "author": {
     "name": "Dr. Ibrahim Alhussain",
     "url": "https://ibrahimalhussain.com/en/"
