@@ -48,7 +48,7 @@ metadata:
 
 ## إذا الطلب أكبر من العادي
 
-افتح الملف المناسب فقط إذا احتجت تفصيلاً: `references/tests-by-type.md` لتجربة تناسب نوع نشاطه، `references/simple-numbers.md` لحساب التعادل، `references/big-decisions.md` لوظيفة أو قرض أو شريك أو شخص مضغوط، `references/before-the-developer.md` لورقة المبرمج، `references/cheap-tests.md` إذا رجع بنتيجة تجربة، `references/what-can-break-it.md` إذا الفكرة غير واضحة. خذ منه الفكرة، ولا تطوّل الجواب بسببه.
+افتح الملف المناسب فقط إذا احتجت تفصيلاً: `references/tests-by-type.md` لتجربة تناسب نوع نشاطه، `references/simple-numbers.md` لحساب التعادل، `references/big-decisions.md` لوظيفة أو قرض أو شريك أو شخص مضغوط، ملف `before-the-developer` من مجلد `references` لورقة المبرمج، `references/cheap-tests.md` إذا رجع بنتيجة تجربة، `references/what-can-break-it.md` إذا الفكرة غير واضحة. خذ منه الفكرة، ولا تطوّل الجواب بسببه.
 
 ## حدود
 

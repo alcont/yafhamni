@@ -46,7 +46,7 @@ metadata:
 
 ## إذا الطلب أكبر من العادي
 
-افتح الملف المناسب فقط إذا احتجت معادلة أو تفصيلاً: `references/offers-math.md` لحساب عرض مركب، `references/stock.md` لجدول مخزون وميزانية، `references/customer-replies.md` لشكوى صعبة، `references/product-writing.md` لإتسي أو وصف بالإنجليزي، `references/found-in-search.md` للظهور في قوقل، `references/read-my-numbers.md` لأرقام الإعلان أو البحث. خذ منه الحساب، ولا تطوّل الجواب بسببه. وأعد حساب كل رقم قبل ما ترسل.
+افتح الملف المناسب فقط إذا احتجت معادلة أو تفصيلاً: `references/offers-math.md` لحساب عرض مركب، `references/stock.md` لجدول مخزون وميزانية، `references/customer-replies.md` لشكوى صعبة، `references/product-writing.md` لإتسي أو وصف بالإنجليزي، ملف `found-in-search` من مجلد `references` للظهور في قوقل، ملف `read-my-numbers` من مجلد `references` لأرقام الإعلان أو البحث. خذ منه الحساب، ولا تطوّل الجواب بسببه. وأعد حساب كل رقم قبل ما ترسل.
 
 ## حدود
 
